@@ -3,7 +3,7 @@ name = "{{ project_name }}"
 version = "0.1.0"
 description = "A template for a python project"
 authors = [
-    { name = "{{ author_name }}", email = "{{ author_email }}" }
+    { name = "{{ author_name | default('Your Name', true) }}", email = "{{ author_email | default('you@example.com', true) }}" }
 ]
 requires-python = "{{ python_version }}"
 dependencies = ["watchdog (>=6.0.0,<7.0.0)"]
