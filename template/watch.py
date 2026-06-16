@@ -36,7 +36,7 @@ class RestartHandler(FileSystemEventHandler):
 
 def start_bot():
     print("[watcher] starting bot...")
-    return subprocess.Popen([sys.executable, "-m", "{{ package_name }}.main"])
+    return subprocess.Popen([sys.executable, "src/main.py"])
 
 
 def stop_bot(proc):

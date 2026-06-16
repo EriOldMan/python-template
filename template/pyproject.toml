@@ -9,7 +9,7 @@ requires-python = "{{ python_version }}"
 dependencies = ["watchdog (>=6.0.0,<7.0.0)"]
 
 [project.scripts]
-{{ project_name }} = "{{ package_name }}.main:main"
+{{ project_name }} = "src.main:main"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

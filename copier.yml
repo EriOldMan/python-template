@@ -7,10 +7,6 @@ project_name:
   type: str
   help: Project name (used for folder/package naming)
 
-package_name:
-  type: str
-  default: "main"
-  help: Python package/module name
 
 author_name:
   type: str
