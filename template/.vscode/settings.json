@@ -1,0 +1,10 @@
+{
+  "editor.defaultFormatter": null,
+  "editor.formatOnSave": false,
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.ruff": "always"
+  },
+
+  "ruff.enable": true
+}

@@ -1,0 +1,26 @@
+# Python project template (Poetry + Ruff + deploy + watcher)
+
+_subdirectory: template
+_templates_suffix: ""
+
+project_name:
+
+  type: str
+  help: Project name (used for folder/package naming)
+
+package_name:
+  type: str
+  default: "{{ project_name | lower | replace('-', '_') }}"
+  help: Python package/module name
+
+author_name:
+  type: str
+  default: "Your Name"
+
+author_email:
+  type: str
+  default: "you@example.com"
+
+python_version:
+  type: str
+  default: ">=3.12"

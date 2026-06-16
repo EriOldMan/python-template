@@ -1,0 +1,30 @@
+[project]
+name = "{{ project_name }}"
+version = "0.1.0"
+description = "A template for a python project"
+authors = [
+    { name = "{{ author_name }}", email = "{{ author_email }}" }
+]
+requires-python = "{{ python_version }}"
+dependencies = ["watchdog (>=6.0.0,<7.0.0)"]
+
+[project.scripts]
+{{ project_name }} = "{{ package_name }}.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.15.16,<0.16.0)",
+    "pre-commit (>=4.6.0,<5.0.0)"
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "ARG", "N"]
+ignore = ["E501"]
+preview = true
