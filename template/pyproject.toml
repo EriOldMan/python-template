@@ -6,7 +6,9 @@ authors = [
     { name = "{{ author_name | default('Your Name', true) }}", email = "{{ author_email | default('you@example.com', true) }}" }
 ]
 requires-python = "{{ python_version }}"
-dependencies = ["watchdog (>=6.0.0,<7.0.0)"]
+dependencies = [
+    "watchdog (>=6.0.0,<7.0.0)"
+]
 
 [project.scripts]
 {{ project_name }} = "src.main:main"
