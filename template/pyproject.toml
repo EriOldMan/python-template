@@ -1,7 +1,7 @@
 [project]
 name = "{{ project_name }}"
 version = "0.1.0"
-description = "A template for a python project"
+description = ""
 authors = [
     { name = "{{ author_name | default('Your Name', true) }}", email = "{{ author_email | default('you@example.com', true) }}" }
 ]
